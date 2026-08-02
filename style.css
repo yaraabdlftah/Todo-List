@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+
+    /* background-color: #f5f5f5; */
+
+}
+:root{
+    --text-color: rgb(176, 93, 176);
+    --aside-bg-color: #fcf4fc;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    font-family: "Poppins", sans-serif;
+}
+
+#aside{
+    background-color: var(--aside-bg-color);
+    height: 100vh;
+    width: 20%;
+    
+
+   
+}
+
+.icon{
+    /* margin-top: 20px; */
+    color: var(--text-color);
+    font-size: 24px;
+    font-weight: bold;
+    padding: 10px 20px;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 30px;
+
+}
+.tasksicon{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 20px;
+    margin-bottom:5px ;
+}
+
+.completed{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 20px;
+     margin-bottom:5px ;
+    
+
+}
+
+.pending{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 20px;
+     margin-bottom:5px ;
+
+
+}
+
+/* #main{
+    height: 100vh;
+    width: 80%;
+} */
+
+.main {
+    flex: 1;
+    padding: 40px;
+}
+
+
+.main h1{
+    font-size: 35px;
+    font-family: sans-serif;
+
+}
+
+.main p{
+    font-size: 14px;
+    color: rgb(159, 158, 158);
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.input{
+    display: flex;
+    gap: 10px;
+}
+
+#task-input{
+    padding: 20px;
+    width: 75%;
+    border-radius: 10px;
+    border: 1px solid rgb(159, 158, 158);
+}
+
+
+#task-date{
+    padding: 20px;
+    width: 10%;
+    border-radius: 10px;
+    border: 1px solid rgb(159, 158, 158);
+}
+
+
+#add-btn{
+    background-color: var(--text-color);
+    padding: 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
