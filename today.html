@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="TaskFlow Pro Today view helps you focus on what matters now with a clear list of today and upcoming tasks." />
+    <meta name="theme-color" content="#4f46e5" />
+    <title>Todo List | Today</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app app--taskflow-pro">
+      <header class="topbar" role="banner">
+        <nav class="topbar__nav" aria-label="Primary">
+          <button class="topbar__menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-sidebar">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <a class="topbar__logo" href="index.html" aria-label="TaskFlow Pro home"> Todo List</a>
+
+          <form class="topbar__search" role="search" aria-label="Search tasks">
+            <span class="topbar__search-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M10.5 3a7.5 7.5 0 1 0 4.73 13.33l4.72 4.72 1.41-1.41-4.72-4.72A7.5 7.5 0 0 0 10.5 3Zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Z" />
+              </svg>
+            </span>
+            <label class="u-visually-hidden" for="task-search">Search tasks</label>
+            <input class="topbar__search-input" id="task-search" name="q" type="search" placeholder="Search tasks, projects, or tags" />
+          </form>
+
+          <div class="topbar__actions" aria-label="User actions">
+            <button class="icon-button" type="button" aria-label="Notifications">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M12 2a6 6 0 0 0-6 6v3.59L4.29 14.3A1 1 0 0 0 5 16h14a1 1 0 0 0 .71-1.7L18 11.59V8a6 6 0 0 0-6-6Zm0 20a3 3 0 0 0 2.82-2h-5.64A3 3 0 0 0 12 22Z" />
+              </svg>
+            </button>
+            <button class="icon-button" type="button" aria-label="Settings">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="m19.14 12.94.86-1.49-1.67-2.89-1.72.38a5.93 5.93 0 0 0-1.28-.74L15 6.5h-6l-.33 1.7c-.45.19-.88.44-1.28.74l-1.72-.38L3 11.45l.86 1.49c-.04.31-.06.63-.06.95s.02.64.06.95L3 16.33l1.67 2.89 1.72-.38c.4.3.83.55 1.28.74L9 21.28h6l.33-1.7c.45-.19.88-.44 1.28-.74l1.72.38L21 16.33l-.86-1.49c.04-.31.06-.63.06-.95s-.02-.64-.06-.95ZM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Z" />
+              </svg>
+            </button>
+            <button class="avatar-button" type="button" aria-label="Open user menu">AP</button>
+          </div>
+        </nav>
+      </header>
+
+      <div class="layout" id="main-content">
+        <aside class="sidebar" id="mobile-sidebar" aria-label="Sidebar">
+          <nav class="sidebar__nav" aria-label="Task sections">
+            <a class="sidebar__item" href="index.html">
+              <span class="sidebar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M4 4h16v16H4V4Zm2 2v12h12V6H6Zm2 2h8v2H8V8Zm0 4h8v2H8v-2Z" />
+                </svg>
+              </span>
+              <span class="sidebar__label">Inbox</span>
+            </a>
+            <a class="sidebar__item sidebar__item--active" href="today.html" aria-current="page">
+              <span class="sidebar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm1 5v5.59l3.7 3.7-1.4 1.41L11 13V7h2Z" />
+                </svg>
+              </span>
+              <span class="sidebar__label">Today</span>
+            </a>
+            <a class="sidebar__item" href="upcoming.html">
+              <span class="sidebar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M7 2h2v2h6V2h2v2h3v18H4V4h3V2Zm11 8H6v10h12V10Z" />
+                </svg>
+              </span>
+              <span class="sidebar__label">Upcoming</span>
+            </a> 
+         <a class="sidebar__item" href="projects.html">
+              <span class="sidebar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M3 6a3 3 0 0 1 3-3h4l2 2h6a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V6Zm3-1a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1h-6.83l-2-2H6Z" />
+                </svg>
+              </span>
+              <span class="sidebar__label">Projects</span>
+            </a>
+          </nav>
+
+          <div class="sidebar__footer">
+            <button class="button button--primary sidebar__add-task" type="button">+ Add Task</button>
+            <a class="sidebar__archive" href="archive.html">
+              <span class="sidebar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M3 3h18v4H3V3Zm1 6h16v12H4V9Zm5 3v2h6v-2H9Z" />
+                </svg>
+              </span>
+              <span class="sidebar__label">Archive</span>
+            </a>
+          </div>
+        </aside>
+
+        <main class="content" aria-label="Main content">
+          <section class="view-toolbar" aria-label="Task filters">
+            <div class="view-toolbar__tabs" role="tablist" aria-label="Task filters">
+              <button class="view-toolbar__pill view-toolbar__pill--active" type="button">All</button>
+              <button class="view-toolbar__pill" type="button">Today</button>
+              <button class="view-toolbar__pill" type="button">Important</button>
+            </div>
+            <div class="view-toolbar__actions">
+              <button class="view-toolbar__dropdown" type="button">Sort: Due Date</button>
+              <button class="view-toolbar__dropdown" type="button">Priority</button>
+            </div>
+          </section>
+
+          <section class="task-section" aria-labelledby="today-section-heading">
+            <header class="task-section__header">
+              <div class="task-section__title-wrap">
+                <h2 class="task-section__title" id="today-section-heading">Today</h2>
+                <span class="task-section__count">0</span>
+              </div>
+            </header>
+
+            <ul class="task-section__list" data-list-group="today" aria-label="Today's tasks"></ul>
+          </section>
+
+          <section class="task-section" aria-labelledby="overdue-section-heading">
+            <header class="task-section__header">
+              <div class="task-section__title-wrap">
+                <h2 class="task-section__title" id="overdue-section-heading">Overdue</h2>
+                <span class="task-section__count">0</span>
+              </div>
+            </header>
+
+            <ul class="task-section__list" data-list-group="overdue" aria-label="Overdue tasks"></ul>
+          </section>
+
+          <section class="task-section" aria-labelledby="upcoming-section-heading">
+            <header class="task-section__header">
+              <div class="task-section__title-wrap">
+                <h2 class="task-section__title" id="upcoming-section-heading">Upcoming</h2>
+                <span class="task-section__count">0</span>
+              </div>
+            </header>
+
+            <ul class="task-section__list" data-list-group="upcoming" aria-label="Upcoming tasks"></ul>
+          </section>
+        </main>
+
+        <aside class="panel" aria-label="Right panel">
+          <section class="card" aria-labelledby="create-task-heading">
+            <h2 class="card__title" id="create-task-heading">Create New Task</h2>
+
+            <form class="task-form" id="create-task-form" action="#" method="post">
+              <div class="task-form__group">
+                <label class="task-form__label" for="task-title">Task Title</label>
+                <input class="task-form__input" id="task-title" name="title" type="text" placeholder="What needs to be done?" />
+              </div>
+
+              <div class="task-form__group">
+                <label class="task-form__label" for="task-description">Description</label>
+                <textarea class="task-form__textarea" id="task-description" name="description" rows="4" placeholder="Add details..."></textarea>
+              </div>
+
+              <div class="task-form__group">
+                <label class="task-form__label" for="task-due-date">Due Date</label>
+                <input class="task-form__input" id="task-due-date" name="dueDate" type="date" />
+              </div>
+
+              <fieldset class="task-form__group task-form__group--priority">
+                <legend class="task-form__label">Priority</legend>
+                <input id="task-priority" name="priority" type="hidden" value="medium" />
+                <div class="task-form__priority-toggle" role="group" aria-label="Select task priority">
+                  <button class="task-form__priority-button" type="button" data-priority="high" aria-pressed="false">High</button>
+                  <button class="task-form__priority-button task-form__priority-button--active" type="button" data-priority="medium" aria-pressed="true">Medium</button>
+                  <button class="task-form__priority-button" type="button" data-priority="low" aria-pressed="false">Low</button>
+                </div>
+              </fieldset>
+
+              <button class="button button--primary task-form__submit" type="submit">Create Task</button>
+            </form>
+          </section>
+
+         <!-- <section class="card card--compact" aria-labelledby="calendar-heading"> -->
+            <!-- <div class="mini-calendar">
+              <div class="mini-calendar__header">
+                <button class="mini-calendar__arrow" type="button" aria-label="Previous month">←</button>
+                <h2 class="mini-calendar__title" id="calendar-heading">October 2023</h2>
+                <button class="mini-calendar__arrow" type="button" aria-label="Next month">→</button>
+              </div>
+              <div class="mini-calendar__weekdays" aria-hidden="true">
+                <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
+              </div> -->
+              <!-- <div class="mini-calendar__grid" aria-label="Calendar dates">
+                <span class="mini-calendar__date">19</span>
+                <span class="mini-calendar__date">20</span>
+                <span class="mini-calendar__date">21</span>
+                <span class="mini-calendar__date">22</span>
+                <span class="mini-calendar__date mini-calendar__date--selected">23</span>
+                <span class="mini-calendar__date">24</span>
+                <span class="mini-calendar__date">25</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- <section class="card card--compact" aria-labelledby="productivity-heading">
+            <h2 class="card__title" id="productivity-heading">Productivity</h2>
+            <p class="card__subtitle">Tasks completed this week</p>
+            <div class="productivity-chart" aria-hidden="true"></div>
+            <div class="productivity-weekdays">
+              <span>M</span><span>T</span><span>W</span><span>T</span><span>F</span>
+            </div> -->
+
+            <!-- <div class="productivity-goal">
+              <div class="productivity-goal__row">
+                <span class="productivity-goal__label">Weekly Goal</span>
+                <span class="productivity-goal__value">82%</span>
+              </div>
+              <div class="productivity-goal__bar" aria-hidden="true">
+                <span class="productivity-goal__fill"></span>
+              </div>
+            </div>
+          </section> -->
+
+          <!-- <section class="card card--promo" aria-labelledby="promo-heading">
+            <h2 class="card__title card__title--light" id="promo-heading">Pro Feature</h2>
+            <p class="card__text card__text--light">Unlock advanced automation and team collaboration.</p>
+            <button class="button button--primary" type="button">Upgrade Now</button>
+          </section>
+        </aside>
+      </div>
+    </div> -->
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

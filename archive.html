@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="TaskFlow Pro archive view for completed or archived tasks." />
+    <meta name="theme-color" content="#4f46e5" />
+    <title>Todo List | Archive</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app app--taskflow-pro">
+      <header class="topbar" role="banner">
+        <nav class="topbar__nav" aria-label="Primary">
+          <button class="topbar__menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-sidebar">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <a class="topbar__logo" href="index.html" aria-label="TaskFlow Pro home">TaskFlow Pro</a>
+        </nav>
+      </header>
+
+      <div class="layout" id="main-content">
+        <aside class="sidebar" id="mobile-sidebar" aria-label="Sidebar">
+          <nav class="sidebar__nav" aria-label="Task sections">
+            <a class="sidebar__item" href="index.html">
+              <span class="sidebar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M4 4h16v16H4V4Zm2 2v12h12V6H6Zm2 2h8v2H8V8Zm0 4h8v2H8v-2Z" />
+                </svg>
+              </span>
+              <span class="sidebar__label">Inbox</span>
+            </a>
+            <a class="sidebar__item" href="today.html">
+              <span class="sidebar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm1 5v5.59l3.7 3.7-1.4 1.41L11 13V7h2Z" />
+                </svg>
+              </span>
+              <span class="sidebar__label">Today</span>
+            </a>
+            <a class="sidebar__item" href="upcoming.html">
+              <span class="sidebar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M7 2h2v2h6V2h2v2h3v18H4V4h3V2Zm11 8H6v10h12V10Z" />
+                </svg>
+              </span>
+              <span class="sidebar__label">Upcoming</span>
+            </a>
+            <a class="sidebar__item" href="projects.html">
+              <span class="sidebar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M3 6a3 3 0 0 1 3-3h4l2 2h6a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V6Zm3-1a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1h-6.83l-2-2H6Z" />
+                </svg>
+              </span>
+              <span class="sidebar__label">Projects</span>
+            </a>
+          </nav>
+
+          <div class="sidebar__footer">
+            <button class="button button--primary sidebar__add-task" type="button">+ Add Task</button>
+            <a class="sidebar__archive sidebar__item--active" href="archive.html" aria-current="page">
+              <span class="sidebar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M3 3h18v4H3V3Zm1 6h16v12H4V9Zm5 3v2h6v-2H9Z" />
+                </svg>
+              </span>
+              <span class="sidebar__label">Archive</span>
+            </a>
+          </div>
+        </aside>
+
+        <main class="content" aria-label="Main content">
+          <section class="card" aria-labelledby="archive-heading">
+            <h1 class="card__title" id="archive-heading">Archive</h1>
+            <p class="card__text">No archived tasks yet</p>
+            <div class="archive-list" aria-label="Archived tasks list"></div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
